@@ -1,0 +1,511 @@
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Segoe UI',sans-serif;
+}
+
+.navbar-brand img{
+height:70px;
+}
+
+.hero{
+height:100vh;
+ background:url('../images/hero.jpeg');
+background-size:cover;
+background-position:center;
+}
+
+.hero-overlay{
+height:100%;
+background:rgba(0,0,0,.45);
+display:flex;
+align-items:center;
+color:white;
+}
+
+.hero-content{
+max-width:700px;
+}
+
+.hero h1{
+font-size:4rem;
+font-weight:700;
+}
+
+.btn-sale{
+background:#d26c22;
+color:white;
+}
+
+.features{
+padding:60px 0;
+}
+
+.features i{
+font-size:2rem;
+color:#003366;
+}
+
+.details{
+padding:100px 0;
+background:#f6f3ee;
+}
+
+.details-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.details-grid div{
+background:white;
+padding:20px;
+border-radius:12px;
+box-shadow:0 3px 10px rgba(0,0,0,.08);
+}
+
+.gallery{
+padding:100px 0;
+}
+
+.gallery-img{
+width:100%;
+height:75vh;
+object-fit:cover;
+border-radius:16px;
+cursor:pointer;
+}
+
+.cta{
+padding:80px;
+text-align:center;
+background:#0d2c54;
+color:white;
+}
+
+footer{
+padding:60px;
+display:flex;
+justify-content:space-between;
+background:#111;
+color:white;
+flex-wrap:wrap;
+}
+
+footer a{
+display:block;
+color:white;
+text-decoration:none;
+margin-bottom:10px;
+}
+
+#modalImage{
+width:100%;
+max-height:90vh;
+object-fit:contain;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:2.2rem;
+}
+
+.gallery-img{
+height:45vh;
+}
+
+footer{
+flex-direction:column;
+gap:30px;
+}
+
+}
+/* CASA LUPITA - WARM BEIGE THEME */
+
+body {
+    background-color: #F3EBDD;
+    color: #3D342B;
+}
+
+/* HEADER */
+
+.navbar {
+    background-color: #FAF5EC !important;
+}
+
+.navbar .nav-link {
+    color: #3D342B !important;
+}
+
+.navbar .nav-link:hover {
+    color: #C76E35 !important;
+}
+
+/* FEATURES */
+
+.features {
+    background-color: #F3EBDD;
+}
+
+.features i {
+    color: #A76B42;
+}
+
+.features p {
+    color: #3D342B;
+}
+
+/* PROPERTY DETAILS */
+
+.details {
+    background-color: #EAE0D0;
+}
+
+.details-grid div {
+    background-color: #FFF9F0;
+    color: #3D342B;
+}
+
+/* GALLERY */
+
+.gallery {
+    background-color: #F3EBDD;
+}
+
+.gallery h2,
+.details h2 {
+    color: #3D342B;
+}
+
+/* BUTTONS */
+
+.btn-sale {
+    background-color: #C76E35;
+    color: white;
+    border: none;
+}
+
+.btn-sale:hover {
+    background-color: #A95527;
+    color: white;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #342A23;
+    color: #FFF9F0;
+}
+
+footer a {
+    color: #FFF9F0;
+}
+
+footer a:hover {
+    color: #E6A575;
+}
+/* CONTACT SECTION AND FOOTER */
+
+.cta,
+footer {
+    background-color: #0D2C54;
+    color: #FFFFFF;
+}
+
+/* FOOTER LINKS */
+
+footer a {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #E6A575;
+}
+/* FOR SALE BUTTON - EXTRA LARGE */
+
+.hero .btn-sale {
+    font-size: 2.4rem;
+    padding: 24px 48px;
+    font-weight: 700;
+    border-radius: 12px;
+    background-color: #c73f35;
+    color: white;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.hero .btn-sale:hover {
+    background-color: #A95527;
+    transform: scale(1.05);
+}
+
+/* RESPONSIVE FOR MOBILE */
+
+@media (max-width: 768px) {
+    .hero .btn-sale {
+        font-size: 1.5rem;
+        padding: 18px 30px;
+    }
+}
+/* CASA LUPITA - HEADER IMPROVEMENTS */
+
+/* Mantener la altura del encabezado */
+.navbar {
+    height: 90px;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+/* Alinear los elementos verticalmente */
+.navbar > .container {
+    height: 100%;
+    align-items: center;
+}
+
+/* Logo más grande */
+.navbar-brand {
+    padding: 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+}
+
+.navbar-brand img {
+    height: 85px;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+/* Letras más grandes del menú */
+.navbar .nav-link {
+    font-size: 21px;
+    font-weight: 600;
+    color: #3D342B !important;
+    padding: 10px 14px !important;
+    transition: color 0.3s ease;
+}
+
+/* Efecto al pasar el cursor */
+.navbar .nav-link:hover {
+    color: #C76E35 !important;
+}
+
+/* Separación entre opciones */
+.navbar-nav {
+    gap: 8px;
+}
+
+/* Adaptación a móviles */
+@media (max-width: 991px) {
+
+    .navbar {
+        height: 80px;
+    }
+
+    .navbar-brand img {
+        height: 72px;
+    }
+
+    .navbar-collapse {
+    background-color: #FAF5EC;
+    padding: 15px 20px;
+    border-radius: 0 0 12px 12px;
+}
+
+} /* End of mobile media query */
+        /* ==================================
+   CASA LUPITA - PROPERTY DETAILS
+================================== */
+
+/* Ampliar la sección */
+.details {
+    padding: 110px 0;
+    background-color: #EAE0D0;
+}
+
+/* Título */
+.details h2 {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 45px;
+    color: #3D342B;
+}
+
+/* Tres columnas por fila */
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* Tarjetas más grandes */
+.details-grid .detail-card {
+    background-color: #FFF9F0;
+    padding: 38px 25px;
+    border-radius: 16px;
+
+    min-height: 160px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+/* Efecto al pasar el cursor */
+.details-grid .detail-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Nombre de la característica */
+.detail-label {
+    display: block;
+    font-size: 22px;
+    font-weight: 700;
+    color: #3D342B;
+    margin-bottom: 12px;
+}
+
+/* Valor principal */
+.detail-value {
+    display: block;
+    font-size: 27px;
+    font-weight: 800;
+    color: #A76B42;
+}
+
+/* Medida secundaria */
+.detail-secondary {
+    display: block;
+    font-size: 18px;
+    font-weight: 700;
+    color: #655548;
+    margin-top: 8px;
+}
+
+/* TABLETS */
+@media (max-width: 991px) {
+
+    .details-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+/* MÓVILES */
+@media (max-width: 600px) {
+
+    .details {
+        padding: 65px 0;
+    }
+
+    .details h2 {
+        font-size: 32px;
+    }
+
+    .details-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .details-grid .detail-card {
+        padding: 28px 18px;
+        min-height: 135px;
+    }
+
+    .detail-label {
+        font-size: 20px;
+    }
+
+    .detail-value {
+        font-size: 24px;
+    }
+
+}
+/* PROPERTY DETAILS - FINAL DESIGN */
+
+.details {
+    background-color: #EAE0D0;
+    padding: 100px 0;
+}
+
+.details h2 {
+    display: block;
+    font-size: 42px;
+    font-weight: 800;
+    color: #3D342B;
+    margin-bottom: 45px;
+}
+
+.details .details-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.details .details-grid .detail-card {
+    background-color: #FFF9F0;
+    padding: 35px 25px;
+    min-height: 170px;
+    border-radius: 16px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* TITLES */
+
+.details .detail-label {
+    font-size: 23px;
+    font-weight: 800;
+    color: #3D342B;
+    margin-bottom: 12px;
+}
+
+/* VALUES */
+
+.details .detail-value {
+    font-size: 28px;
+    font-weight: 800;
+    color: #A76B42;
+}
+
+/* SECONDARY VALUES */
+
+.details .detail-secondary {
+    font-size: 19px;
+    font-weight: 700;
+    color: #655548;
+    margin-top: 8px;
+}
+
+/* TABLETS */
+
+@media(max-width:991px) {
+    .details .details-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:600px) {
+    .details .details-grid {
+        grid-template-columns: 1fr;
+    }
+}
